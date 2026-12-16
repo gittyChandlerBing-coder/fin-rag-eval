@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#Local pdf corpus (never commit large binary files)
+data/
