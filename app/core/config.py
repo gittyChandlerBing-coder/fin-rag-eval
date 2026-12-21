@@ -14,10 +14,6 @@ class Settings(BaseSettings):
     app_env: Literal["development", "staging", "production"] = "development"
     log_level: Literal["DEBUG", "INFO", "WARNING", "ERROR"] = "INFO"
 
-    # Qdrant Cloud
-    qdrant_url: str
-    qdrant_api_key: SecretStr
-    qdrant_collection: str = "fin_documents"
 
     # Embeddings & LLM Providers
     gemini_api_key: SecretStr
@@ -26,6 +22,10 @@ class Settings(BaseSettings):
     # Upstash Redis
     upstash_redis_rest_url: str
     upstash_redis_rest_token: SecretStr
+
+    # Upstash Vector (Hybrid Index)
+    upstash_vector_rest_url: str
+    upstash_vector_rest_token: SecretStr
 
     # Langfuse Cloud
     langfuse_public_key: str

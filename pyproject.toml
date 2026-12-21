@@ -16,6 +16,8 @@ dependencies = [
     "httpx>=0.27.0,<1.0.0", 
     "tenacity>=9.0.0,<10.0.0",
     "pymupdf4llm>=0.0.17",
+    "google-genai>=1.0.0",
+    "upstash-vector>=0.7.0",
 ]
 
 [project.optional-dependencies]

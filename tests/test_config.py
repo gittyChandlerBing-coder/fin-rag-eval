@@ -7,8 +7,8 @@ from app.core.config import Settings, get_settings
 VALID_ENV = {
     "APP_ENV": "development",
     "LOG_LEVEL": "INFO",
-    "QDRANT_URL": "https://your-cluster.cloud.qdrant.io:6333",
-    "QDRANT_API_KEY": "your_qdrant_api_key",
+    "UPSTASH_VECTOR_REST_URL":"https://your-vector-index.upstash.io",
+    "UPSTASH_VECTOR_REST_TOKEN": "test_upstash_vector_token",
     "QDRANT_COLLECTION": "fin_rag_documents",
     "GEMINI_API_KEY": "your_gemini_api_key",
     "GROQ_API_KEY": "test_groq_key",
