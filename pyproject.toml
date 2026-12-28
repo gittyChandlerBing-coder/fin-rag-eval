@@ -18,6 +18,9 @@ dependencies = [
     "pymupdf4llm>=0.0.17",
     "google-genai>=1.0.0",
     "upstash-vector>=0.7.0",
+    "groq>=0.13.0",
+    "upstash-redis>=1.1.0",
+    "python-multipart>=0.0.12",
 ]
 
 [project.optional-dependencies]
