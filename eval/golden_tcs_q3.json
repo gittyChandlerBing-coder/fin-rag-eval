@@ -1,0 +1,98 @@
+[
+  {
+    "id": "q01_headline_metrics",
+    "category": "headline",
+    "question": "What were TCS Q3 FY26 INR revenue, operating margin, and order book TCV?",
+    "answerable": true,
+    "expected_pages": [3],
+    "expected_facts": ["670,870", "25.2%", "9.3"]
+  },
+  {
+    "id": "q02_headcount_attrition",
+    "category": "people",
+    "question": "What were TCS closing headcount and voluntary LTM attrition in IT Services in Q3 FY26?",
+    "answerable": true,
+    "expected_pages": [3, 11],
+    "expected_facts": ["582,163", "13.5%"]
+  },
+  {
+    "id": "q03_india_market_growth",
+    "category": "table_lookup",
+    "question": "What was India's percentage share of revenue and YoY constant currency growth in Q3 FY26?",
+    "answerable": true,
+    "expected_pages": [7],
+    "expected_facts": ["6.1", "34.3"]
+  },
+  {
+    "id": "q04_bfsi_vertical",
+    "category": "table_lookup",
+    "question": "What was the BFSI vertical's percentage share of revenue and YoY INR growth in Q3 FY26?",
+    "answerable": true,
+    "expected_pages": [8],
+    "expected_facts": ["31.9", "9.6"]
+  },
+  {
+    "id": "q05_clients_100m_quarter_trap",
+    "category": "quarter_comparison",
+    "question": "How many US$ 100m+ clients did TCS have in Q3 FY26 compared to Q2 FY26?",
+    "answerable": true,
+    "expected_pages": [9],
+    "expected_facts": ["62", "60"]
+  },
+  {
+    "id": "q06_diversity_learning",
+    "category": "people",
+    "question": "What percentage of TCS employees were women, how many nationalities were represented, and what were the YTD learning hours?",
+    "answerable": true,
+    "expected_pages": [11],
+    "expected_facts": ["35.1%", "149", "51.2"]
+  },
+  {
+    "id": "q07_cash_flow_summary",
+    "category": "annexure_table",
+    "question": "What were TCS Net Cash from Operations, Capital Expenditure, and Free Cash Flow in Q3 FY26 in INR Mn?",
+    "answerable": true,
+    "expected_pages": [15],
+    "expected_facts": ["139,010", "9,180", "124,230"]
+  },
+  {
+    "id": "q08_ind_as_crore_trap",
+    "category": "multi_standard",
+    "question": "Under Consolidated Ind AS in INR Crore, what were TCS Revenue, Net Profit, and Earnings Per Share in Q3 FY26?",
+    "answerable": true,
+    "expected_pages": [20],
+    "expected_facts": ["67,087", "13,438", "37.14"]
+  },
+  {
+    "id": "q09_currency_usd_rate",
+    "category": "annexure_table",
+    "question": "What was the average realized USD rate in INR and USD percentage of revenue in Q3 FY26?",
+    "answerable": true,
+    "expected_pages": [22],
+    "expected_facts": ["89.34", "49.34%"]
+  },
+  {
+    "id": "q10_unanswerable_fy27_guidance",
+    "category": "refusal_trap",
+    "question": "What is TCS official revenue growth guidance for FY27?",
+    "answerable": false,
+    "expected_pages": [],
+    "expected_facts": []
+  },
+  {
+    "id": "q11_unanswerable_competitor",
+    "category": "refusal_trap",
+    "question": "What operating margin did Infosys report in Q3 FY26?",
+    "answerable": false,
+    "expected_pages": [],
+    "expected_facts": []
+  },
+  {
+    "id": "q12_unanswerable_ceo_pay",
+    "category": "refusal_trap",
+    "question": "What was the TCS CEO's total annual salary and bonus in FY26?",
+    "answerable": false,
+    "expected_pages": [],
+    "expected_facts": []
+  }
+]
