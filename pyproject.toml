@@ -21,6 +21,7 @@ dependencies = [
     "groq>=0.13.0",
     "upstash-redis>=1.1.0",
     "python-multipart>=0.0.12",
+    "streamlit>=1.40.0",
 ]
 
 [project.optional-dependencies]
