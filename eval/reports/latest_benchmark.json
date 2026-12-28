@@ -1,0 +1,674 @@
+{
+  "gate_passed": true,
+  "gate_failures": [],
+  "summaries": {
+    "dense": {
+      "mode": "dense",
+      "total_cases": 12,
+      "answerable_cases": 9,
+      "unanswerable_cases": 3,
+      "hit_at_k": 1.0,
+      "mrr_at_k": 0.9444,
+      "fact_recall": 0.6667,
+      "citation_precision": 0.6667,
+      "refusal_accuracy": 1.0,
+      "grounded_answer_rate": 0.6667,
+      "avg_latency_ms": 4256.8,
+      "total_tokens": 16044
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "total_cases": 12,
+      "answerable_cases": 9,
+      "unanswerable_cases": 3,
+      "hit_at_k": 1.0,
+      "mrr_at_k": 0.9444,
+      "fact_recall": 0.8889,
+      "citation_precision": 0.8889,
+      "refusal_accuracy": 1.0,
+      "grounded_answer_rate": 0.8889,
+      "avg_latency_ms": 8752.32,
+      "total_tokens": 16093
+    }
+  },
+  "details": {
+    "dense": [
+      {
+        "case_id": "q01_headline_metrics",
+        "category": "headline",
+        "question": "What were TCS Q3 FY26 INR revenue, operating margin, and order book TCV?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          3,
+          1,
+          3,
+          13,
+          20
+        ],
+        "cited_pages": [
+          3,
+          3
+        ],
+        "answer": "TCS Q3 FY26 reported an INR revenue of \u20b9670,870\u202fmillion, an operating margin of 25.2\u202f%, and an order\u2011book total contract value (TCV) of $9.3\u202fbillion[1][3].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 5252.77,
+        "prompt_tokens": 1057,
+        "completion_tokens": 318
+      },
+      {
+        "case_id": "q02_headcount_attrition",
+        "category": "people",
+        "question": "What were TCS closing headcount and voluntary LTM attrition in IT Services in Q3 FY26?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          3,
+          3,
+          1,
+          8,
+          11
+        ],
+        "cited_pages": [
+          3,
+          3
+        ],
+        "answer": "TCS\u2019s Q3 FY26 financial results reported a closing headcount of **582,163** employees, with a voluntary LTM attrition rate of **13.5\u202f%** in IT Services[1][2].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 1316.42,
+        "prompt_tokens": 1010,
+        "completion_tokens": 179
+      },
+      {
+        "case_id": "q03_india_market_growth",
+        "category": "table_lookup",
+        "question": "What was India's percentage share of revenue and YoY constant currency growth in Q3 FY26?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          3,
+          7,
+          22,
+          8,
+          13
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 0.5,
+        "fact_recall": 0.0,
+        "citation_precision": 0.0,
+        "refusal_correct": false,
+        "latency_ms": 1306.46,
+        "prompt_tokens": 1458,
+        "completion_tokens": 173
+      },
+      {
+        "case_id": "q04_bfsi_vertical",
+        "category": "table_lookup",
+        "question": "What was the BFSI vertical's percentage share of revenue and YoY INR growth in Q3 FY26?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          8,
+          3,
+          13,
+          7,
+          20
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 0.0,
+        "citation_precision": 0.0,
+        "refusal_correct": false,
+        "latency_ms": 1159.12,
+        "prompt_tokens": 1428,
+        "completion_tokens": 285
+      },
+      {
+        "case_id": "q05_clients_100m_quarter_trap",
+        "category": "quarter_comparison",
+        "question": "How many US$ 100m+ clients did TCS have in Q3 FY26 compared to Q2 FY26?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          9,
+          3,
+          3,
+          1,
+          8
+        ],
+        "cited_pages": [
+          9
+        ],
+        "answer": "TCS had **62** US$\u202f100\u202fmillion\u2011plus clients in Q3\u202fFY26, up from **60** in Q2\u202fFY26[1].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 1273.25,
+        "prompt_tokens": 1043,
+        "completion_tokens": 166
+      },
+      {
+        "case_id": "q06_diversity_learning",
+        "category": "people",
+        "question": "What percentage of TCS employees were women, how many nationalities were represented, and what were the YTD learning hours?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          11,
+          11,
+          3,
+          11,
+          23
+        ],
+        "cited_pages": [
+          11,
+          11
+        ],
+        "answer": "- Women employees: **35.1\u202f%**\u202f[2]  \n- Nationalities represented: **149**\u202f[2]  \n- YTD learning hours: **51.2\u202fmillion**\u202f[1]",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 1477.53,
+        "prompt_tokens": 757,
+        "completion_tokens": 160
+      },
+      {
+        "case_id": "q07_cash_flow_summary",
+        "category": "annexure_table",
+        "question": "What were TCS Net Cash from Operations, Capital Expenditure, and Free Cash Flow in Q3 FY26 in INR Mn?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          15,
+          3,
+          1,
+          20,
+          13
+        ],
+        "cited_pages": [
+          15
+        ],
+        "answer": "TCS reported the following cash\u2011flow figures for Q3 FY26 (in \u20b9\u202fMn):\n\n- **Net Cash from Operations:** 139,010\u202f[1]  \n- **Capital Expenditure:** 9,180\u202f[1]  \n- **Free Cash Flow:** 124,230\u202f[1]",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 1319.72,
+        "prompt_tokens": 1128,
+        "completion_tokens": 213
+      },
+      {
+        "case_id": "q08_ind_as_crore_trap",
+        "category": "multi_standard",
+        "question": "Under Consolidated Ind AS in INR Crore, what were TCS Revenue, Net Profit, and Earnings Per Share in Q3 FY26?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          20,
+          3,
+          1,
+          13,
+          13
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 0.0,
+        "citation_precision": 0.0,
+        "refusal_correct": false,
+        "latency_ms": 2399.12,
+        "prompt_tokens": 1041,
+        "completion_tokens": 205
+      },
+      {
+        "case_id": "q09_currency_usd_rate",
+        "category": "annexure_table",
+        "question": "What was the average realized USD rate in INR and USD percentage of revenue in Q3 FY26?",
+        "answerable": true,
+        "mode": "dense",
+        "retrieved_pages": [
+          22,
+          3,
+          13,
+          20,
+          8
+        ],
+        "cited_pages": [
+          22
+        ],
+        "answer": "The average realized USD rate in INR for Q3 FY26 was **89.34** and the USD portion of revenue was **49.34\u202f%** of total revenue [1].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 11380.44,
+        "prompt_tokens": 1420,
+        "completion_tokens": 162
+      },
+      {
+        "case_id": "q10_unanswerable_fy27_guidance",
+        "category": "refusal_trap",
+        "question": "What is TCS official revenue growth guidance for FY27?",
+        "answerable": false,
+        "mode": "dense",
+        "retrieved_pages": [
+          8,
+          4,
+          1,
+          7,
+          5
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": null,
+        "mrr_at_k": null,
+        "fact_recall": null,
+        "citation_precision": null,
+        "refusal_correct": true,
+        "latency_ms": 8533.85,
+        "prompt_tokens": 1238,
+        "completion_tokens": 102
+      },
+      {
+        "case_id": "q11_unanswerable_competitor",
+        "category": "refusal_trap",
+        "question": "What operating margin did Infosys report in Q3 FY26?",
+        "answerable": false,
+        "mode": "dense",
+        "retrieved_pages": [
+          3,
+          13,
+          17,
+          20,
+          8
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": null,
+        "mrr_at_k": null,
+        "fact_recall": null,
+        "citation_precision": null,
+        "refusal_correct": true,
+        "latency_ms": 9391.8,
+        "prompt_tokens": 1413,
+        "completion_tokens": 101
+      },
+      {
+        "case_id": "q12_unanswerable_ceo_pay",
+        "category": "refusal_trap",
+        "question": "What was the TCS CEO's total annual salary and bonus in FY26?",
+        "answerable": false,
+        "mode": "dense",
+        "retrieved_pages": [
+          1,
+          23,
+          20,
+          14,
+          20
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": null,
+        "mrr_at_k": null,
+        "fact_recall": null,
+        "citation_precision": null,
+        "refusal_correct": true,
+        "latency_ms": 6271.09,
+        "prompt_tokens": 848,
+        "completion_tokens": 139
+      }
+    ],
+    "hybrid": [
+      {
+        "case_id": "q01_headline_metrics",
+        "category": "headline",
+        "question": "What were TCS Q3 FY26 INR revenue, operating margin, and order book TCV?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          3,
+          3,
+          4,
+          17,
+          1
+        ],
+        "cited_pages": [
+          3,
+          3
+        ],
+        "answer": "TCS Q3 FY26 reported the following figures:\n\n- **INR revenue:** \u20b9\u202f670,870\u202fmillion\u202f[1]  \n- **Operating margin:** 25.2\u202f%\u202f[1]  \n- **Order book total contract value (TCV):** $\u202f9.3\u202fbillion\u202f[2]",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 8648.67,
+        "prompt_tokens": 1065,
+        "completion_tokens": 289
+      },
+      {
+        "case_id": "q02_headcount_attrition",
+        "category": "people",
+        "question": "What were TCS closing headcount and voluntary LTM attrition in IT Services in Q3 FY26?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          3,
+          11,
+          9,
+          3,
+          1
+        ],
+        "cited_pages": [
+          3
+        ],
+        "answer": "TCS\u2019s Q3 FY26 closing headcount was **582,163** and the voluntary LTM attrition rate in IT Services was **13.5\u202f%**[1].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 8211.77,
+        "prompt_tokens": 895,
+        "completion_tokens": 234
+      },
+      {
+        "case_id": "q03_india_market_growth",
+        "category": "table_lookup",
+        "question": "What was India's percentage share of revenue and YoY constant currency growth in Q3 FY26?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          3,
+          7,
+          22,
+          4,
+          5
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 0.5,
+        "fact_recall": 0.0,
+        "citation_precision": 0.0,
+        "refusal_correct": false,
+        "latency_ms": 10110.16,
+        "prompt_tokens": 1358,
+        "completion_tokens": 119
+      },
+      {
+        "case_id": "q04_bfsi_vertical",
+        "category": "table_lookup",
+        "question": "What was the BFSI vertical's percentage share of revenue and YoY INR growth in Q3 FY26?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          8,
+          3,
+          7,
+          4,
+          13
+        ],
+        "cited_pages": [
+          8
+        ],
+        "answer": "The BFSI vertical accounted for **31.9\u202f% of revenue** in Q3 FY26, and its **YoY INR growth was 9.6\u202f%**[1].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 9176.84,
+        "prompt_tokens": 1441,
+        "completion_tokens": 183
+      },
+      {
+        "case_id": "q05_clients_100m_quarter_trap",
+        "category": "quarter_comparison",
+        "question": "How many US$ 100m+ clients did TCS have in Q3 FY26 compared to Q2 FY26?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          9,
+          3,
+          20,
+          5,
+          3
+        ],
+        "cited_pages": [
+          9
+        ],
+        "answer": "TCS had **62** US$\u202f100\u202fmillion\u2011plus clients in Q3\u202fFY26, up from **60** in Q2\u202fFY26[1].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 9767.03,
+        "prompt_tokens": 1183,
+        "completion_tokens": 426
+      },
+      {
+        "case_id": "q06_diversity_learning",
+        "category": "people",
+        "question": "What percentage of TCS employees were women, how many nationalities were represented, and what were the YTD learning hours?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          11,
+          11,
+          11,
+          1,
+          3
+        ],
+        "cited_pages": [
+          11,
+          11
+        ],
+        "answer": "- Women employees: **35.1\u202f%**\u202f[2]  \n- Nationalities represented: **149**\u202f[2]  \n- YTD learning hours: **51.2\u202fmillion**\u202f[1]",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 8551.95,
+        "prompt_tokens": 768,
+        "completion_tokens": 212
+      },
+      {
+        "case_id": "q07_cash_flow_summary",
+        "category": "annexure_table",
+        "question": "What were TCS Net Cash from Operations, Capital Expenditure, and Free Cash Flow in Q3 FY26 in INR Mn?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          15,
+          3,
+          20,
+          1,
+          5
+        ],
+        "cited_pages": [
+          15
+        ],
+        "answer": "TCS reported the following cash\u2011flow figures for Q3 FY26 (in \u20b9\u202fMn):\n\n- **Net Cash from Operations:** \u20b9139,010\u202fMn[1]  \n- **Capital Expenditure:** \u20b99,180\u202fMn[1]  \n- **Free Cash Flow:** \u20b9124,230\u202fMn[1]",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 8506.07,
+        "prompt_tokens": 1115,
+        "completion_tokens": 264
+      },
+      {
+        "case_id": "q08_ind_as_crore_trap",
+        "category": "multi_standard",
+        "question": "Under Consolidated Ind AS in INR Crore, what were TCS Revenue, Net Profit, and Earnings Per Share in Q3 FY26?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          20,
+          3,
+          13,
+          20,
+          20
+        ],
+        "cited_pages": [
+          20,
+          20
+        ],
+        "answer": "Under the Consolidated Ind AS figures in INR\u202fCrore for Q3 FY26:\n\n- **Revenue:** \u20b9\u202f67,087\u202fcrore[1]  \n- **Net Profit:** \u20b9\u202f13,438\u202fcrore[5]  \n- **Earnings Per Share (\u20b9):** \u20b9\u202f37.14[5]",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 6751.73,
+        "prompt_tokens": 1055,
+        "completion_tokens": 192
+      },
+      {
+        "case_id": "q09_currency_usd_rate",
+        "category": "annexure_table",
+        "question": "What was the average realized USD rate in INR and USD percentage of revenue in Q3 FY26?",
+        "answerable": true,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          22,
+          3,
+          17,
+          13,
+          20
+        ],
+        "cited_pages": [
+          22
+        ],
+        "answer": "The average realized USD rate in INR for Q3\u202fFY26 was **89.34** and the USD portion of revenue was **49.34\u202f%** of total revenue [1].",
+        "grounded": true,
+        "hit_at_k": 1.0,
+        "mrr_at_k": 1.0,
+        "fact_recall": 1.0,
+        "citation_precision": 1.0,
+        "refusal_correct": true,
+        "latency_ms": 11245.74,
+        "prompt_tokens": 1386,
+        "completion_tokens": 162
+      },
+      {
+        "case_id": "q10_unanswerable_fy27_guidance",
+        "category": "refusal_trap",
+        "question": "What is TCS official revenue growth guidance for FY27?",
+        "answerable": false,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          4,
+          8,
+          5,
+          7,
+          1
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": null,
+        "mrr_at_k": null,
+        "fact_recall": null,
+        "citation_precision": null,
+        "refusal_correct": true,
+        "latency_ms": 7844.92,
+        "prompt_tokens": 1238,
+        "completion_tokens": 142
+      },
+      {
+        "case_id": "q11_unanswerable_competitor",
+        "category": "refusal_trap",
+        "question": "What operating margin did Infosys report in Q3 FY26?",
+        "answerable": false,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          3,
+          5,
+          4,
+          4,
+          5
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": null,
+        "mrr_at_k": null,
+        "fact_recall": null,
+        "citation_precision": null,
+        "refusal_correct": true,
+        "latency_ms": 9760.75,
+        "prompt_tokens": 1326,
+        "completion_tokens": 101
+      },
+      {
+        "case_id": "q12_unanswerable_ceo_pay",
+        "category": "refusal_trap",
+        "question": "What was the TCS CEO's total annual salary and bonus in FY26?",
+        "answerable": false,
+        "mode": "hybrid",
+        "retrieved_pages": [
+          1,
+          2,
+          22,
+          15,
+          23
+        ],
+        "cited_pages": [],
+        "answer": "I cannot answer this based on the provided financial documents.",
+        "grounded": false,
+        "hit_at_k": null,
+        "mrr_at_k": null,
+        "fact_recall": null,
+        "citation_precision": null,
+        "refusal_correct": true,
+        "latency_ms": 6452.26,
+        "prompt_tokens": 821,
+        "completion_tokens": 118
+      }
+    ]
+  }
+}
